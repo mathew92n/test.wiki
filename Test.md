@@ -1,0 +1,2 @@
+### https://buildmedia.readthedocs.org/media/pdf/django/latest/django.pdf
+# Check it
